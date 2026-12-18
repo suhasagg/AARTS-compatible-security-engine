@@ -1,0 +1,19 @@
+# Example for a document assistant. Replace these reserved example destinations.
+web_hosts = ["docs.example.org"]
+mcp_servers = ["catalog"]
+child_tools = ["file_read"]
+deny_tools = ["file_delete"]
+ask_tools = ["shell", "code_exec", "file_write", "file_edit", "database", "package_install", "browser", "other", "delegate"]
+protected_segments = [".ssh", ".aws", ".env", ".gnupg", ".kube"]
+
+max_tool_calls = 100
+max_llm_requests = 50
+max_subagents = 8
+max_delegation_depth = 8
+max_session_events = 2000
+max_sessions = 1000
+max_tokens_per_request = 128000
+session_seconds = 3600
+approval_seconds = 120
+audit_rows = 10000
+sample_allow_every = 1
